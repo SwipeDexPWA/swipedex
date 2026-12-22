@@ -1,0 +1,258 @@
+{
+  "name": {
+    "prefix": "",
+    "firstname": "Joel",
+    "middlename": "L.",
+    "lastname": "Gallinero",
+    "suffix": "",
+    "fullname": ""
+  },
+  "company": {
+    "name": "AniGen",
+    "shortname": "AniGen",
+    "description": "a Virtual Reality company",
+    "position": "VR/AR Developer",
+    "services": "Virtual Reality, Augmented Reality"
+  },
+  "address": {
+    "building": "",
+    "street": "San Antonio",
+    "town": "Oton",
+    "city": "Iloilo",
+    "state": "",
+    "zipcode": "5020",
+    "country": "Philippines",
+    "initial": "PH",
+    "fulladdress": ""
+  },
+  "contacts": {
+    "mobile": "+63 916 472 9358",
+    "mobile1": "",
+    "mobile2": "",
+    "mobile3": "",
+    "phone": "",
+    "phone1": "",
+    "phone2": "",
+    "phone3": "",
+    "landline": "",
+    "landline1": "",
+    "landline2": "",
+    "landline3": "",
+    "fax": "",
+    "mainphone": "{{ contacts.mobile }}",
+    "sms": "",
+    "messenger": "https://m.me/anigenvr",
+    "whatsapp": "",
+    "viber": "",
+    "telegram": "",
+    "email": "info@anigen.vr",
+    "website": "https://www.anigen.vr"
+  },
+  "maps": {
+    "googlemaps": "https://maps.app.goo.gl/oMQfEypEwxpaU7Xu8",
+    "waze": "",
+    "openstreetmap": ""
+  },
+  "meetings": {
+    "zoom": "",
+    "jitsi": ""
+  },
+  "links": {
+    "linkedin": "",
+    "fiverr": ""
+  },
+  "socials": {
+    "facebook": "",
+    "x": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": ""
+  },
+  "media": {
+    "logo": "logo.png",
+    "photo": ""
+  },
+  "theme": {
+    "color": "#000000",
+    "bgcolor": "#000000"
+  },
+  "pwa": {
+    "webapp": "https://swipedex.app/anigen",
+    "swipedex": "https://swipedex.app"
+  },
+  "metatags": {
+    "title": "{{ company.name }} VR",
+    "description": "Virtual reality (VR) is a simulated experience that employs 3D head-mounted displays and pose tracking to give the user an immersive feel of a virtual world.",
+    "keywords": "{{ company.name }}, {{ company.position }}, {{ company.services }}, {{ name.fullname }}, {{ address.fulladdress }}",
+    "author": "[SD] SwipeDex℠"
+  },
+  "manifest": {
+    "name": "{{ company.name }}",
+    "short_name": "{{ company.shortname }}",
+    "start_url": "/",
+    "scope": "/",
+    "display": "fullscreen",
+    "orientation": "any",
+    "background_color": "{{ theme.bgcolor }}",
+    "theme_color": "{{ theme.color }}"
+  },
+  "schema": {
+    "type": "LocalBusiness"
+  },
+  "vcard": {
+    "vcardDisplay": "company",
+    "logo": "{{ media.logo }}",
+    "photo": "{{ media.photo }}"
+  },
+  "qrOrder": [
+    "share",
+    "onlinevcard",
+    "offlinevcard",
+    "messenger",
+    "mobile",
+    "email",
+    "website",
+    "googlemaps"
+  ],
+  "vcfOrder": [
+    "share",
+    "messenger",
+    "fiverr",
+    "googlemaps"
+  ],
+  "fonts": [
+    {
+      "font": "Montserrat-SemiBold.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "font": "Montserrat-Medium.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "font": "Poppins-Regular.woff2",
+      "type": "font/woff2"
+    },
+    {
+      "font": "Poppins-Medium.woff2",
+      "type": "font/woff2"
+    }
+  ],
+  "monocoque": {
+    "topleft": "{{ include widget-logo }}",
+    "topcenter": "",
+    "topright": "{{ include widget-elipse-pwa }}",
+    "centerleft": "",
+    "centerright": "",
+    "bottomleft": "{{ include widget-content }}",
+    "bottomcenter": "",
+    "bottomright": "{{ include widget-navigation }}"
+  },
+  "widget": {
+    "logo": {
+      "image": "AniGen.svg",
+      "preset": "w='22' ds='000'"
+    },
+    "elipse": {
+      "icon": "w='1'",
+      "preset": "w='2' ds='000'",
+      "list": "ff='p' fw='600' fs='0.4' c='000'",
+      "term": "ff='p' fw='400' fs='0.4' c='000'",
+      "details": "ff='p' fw='400' fs='0.4' c='000'",
+      "copyright": "ff='p' fw='400' fs='0.3' c='000'"
+    },
+    "content": {
+      "block": {
+        "text": "VR",
+        "preset": "ff='m' fs='4' fw='700' c='09f' ts='000' pb='15' lh='0.7'"
+      },
+      "surtitle": {
+        "text": "",
+        "preset": ""
+      },
+      "title": {
+        "text": "Virtual Reality",
+        "preset": "ff='m' fs='1.2' fw='700' c='fff' ts='000'"
+      },
+      "subtitle": {
+        "text": "",
+        "preset": ""
+      },
+      "description": {
+        "text": "is a computer-generated, three-dimensional environment that lets you explore and interact with a simulated world in real time, usually through a head-mounted display and motion tracking.",
+        "preset": "ff='p' fs='0.5' c='fff' ts='000' w='25'"
+      },
+      "price": {
+        "text": "",
+        "preset": ""
+      }
+    }
+  },
+  "navigation": [
+    {
+      "icon": "../profile.svg",
+      "size": "w='1'",
+      "tooltip": "title: Home; pos: left",
+      "anchor": "#home",
+      "preset": "bg='09f' p='0.25' br='50%'"
+    },
+    {
+      "icon": "../about.svg",
+      "size": "w='1'",
+      "tooltip": "title: About; pos: left",
+      "anchor": "#about",
+      "preset": "bg='09f' p='0.25' br='50%'"
+    },
+    {
+      "icon": "../mobile.svg",
+      "size": "w='1'",
+      "tooltip": "title: Contact; pos: left",
+      "anchor": "#console",
+      "preset": "bg='09f' p='0.25' br='50%'"
+    }
+  ],
+  "about": {
+    "surtitle": {
+      "text": "",
+      "preset": "ff='p' fs='1.2' fw='700' c='fff'"
+    },
+    "leftitle": {
+      "text": "AniGen VR",
+      "preset": "ff='m' fs='3.5' fw='700' c='09f' lh='1'"
+    },
+    "rightitle": {
+      "text": "Virtual Reality",
+      "preset": "ff='m' fs='3.5' fw='500' c='fff' lh='1'"
+    },
+    "subtitle": {
+      "text": "",
+      "preset": ""
+    },
+    "description": {
+      "text": "Virtual reality (VR) is a simulated experience that employs 3D head-mounted displays and pose tracking to give the user an immersive feel of a virtual world. Applications of virtual reality include entertainment (particularly video games), education (such as medical, safety, or military training),[1] research [2][3][4] and business (such as virtual meetings).",
+      "preset": "ff='p' fs='0.5' c='fff'"
+    },
+    "button": {
+      "text": "Contact Us",
+      "link": "#console",
+      "preset": "c='fff' bc='fff' bs='s' bw='1' br='30'"
+    },
+    "background": "",
+    "blend": "uk-background-blend-multiply uk-background-secondary"
+  },
+  "console": {
+    "background": "console.webp",
+    "blend": "uk-background-blend-overlay uk-background-secondary"
+  },
+  "qrcode": {
+    "qrStyle": "logo",
+    "qrLogo": "logo.png",
+    "qrLogoSize": 18,
+    "qrLogoShape": "circle"
+  },
+  "license": {
+    "expires": "2076-08-20T00:00:00",
+    "disabled": false,
+    "redirect": "https://m.me/joelgallinero"
+  }
+}
